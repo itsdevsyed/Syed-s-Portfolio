@@ -1,13 +1,12 @@
 "use client"
 
-import React from "react";
 import {
-  Html,
   Body,
+  Container,
   Head,
   Heading,
   Hr,
-  Container,
+  Html,
   Preview,
   Section,
   Text,
@@ -36,7 +35,7 @@ export default function ContactFormEmail({
               </Heading>
               <Text>{message}</Text>
               <Hr />
-              <Text>The sender's email is: {senderEmail}</Text>
+              <Text>The sender's email is like this : {senderEmail}</Text>
             </Section>
           </Container>
         </Body>
